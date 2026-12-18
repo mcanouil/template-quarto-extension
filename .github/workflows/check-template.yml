@@ -1,0 +1,30 @@
+name: Check template
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions: {}
+
+jobs:
+  placeholders:
+    name: Placeholders
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Fail on an unknown placeholder
+        run: |
+          known='name|title|author|version|quarto_version|year|date|license|github_org|family_names|given_names|orcid|site_url|description|class_name|repo|extension_type|formats'
+          unknown="$(grep -rnoE --exclude-dir=.git '%%[a-z_]+%%' . | grep -vE "%%(${known})%%" || true)"
+          if [[ -n "${unknown}" ]]; then
+            echo "Unknown placeholders:" >&2
+            echo "${unknown}" >&2
+            exit 1
+          fi

@@ -1,0 +1,79 @@
+# Labels for a repository: the conventional commit types, plus priority, difficulty and status.
+- name: 'Difficulty: [1] Novice'
+  color: "0E8A16"
+  description: ""
+- name: 'Difficulty: [2] Intermediate'
+  color: "FBCA04"
+  description: ""
+- name: 'Difficulty: [3] Advanced'
+  color: "B60205"
+  description: ""
+- name: 'Priority: [1] Low'
+  color: "0E8A16"
+  description: ""
+- name: 'Priority: [2] Medium'
+  color: "FBCA04"
+  description: ""
+- name: 'Priority: [3] High'
+  color: "B60205"
+  description: ""
+- name: 'Status: Blocked :lock:'
+  color: "FFFFFF"
+  description: This will not be worked on and/or merged
+- name: 'Status: Duplicate :lock_with_ink_pen:'
+  color: "FFFFFF"
+  description: This issue or pull request already exists
+- name: 'Status: Good First Issue :beginner:'
+  color: "FFFFFF"
+  description: Good for newcomers
+- name: 'Status: Help :sos:'
+  color: "FFFFFF"
+  description: Extra attention is needed
+- name: 'Status: Stale :zzz:'
+  color: "FFFFFF"
+  description: This has no recent activity or may no longer be relevant
+- name: 'Type: Bug :bug:'
+  color: "B60205"
+  description: Issues related to bugs, errors, or mistakes
+- name: 'Type: CI/CD :robot:'
+  color: "333333"
+  description: Issues related to continuous integration and deployment
+- name: 'Type: Dependencies :arrow_up:'
+  color: "F733A5"
+  description: Issues related to dependencies, which are external libraries or packages that are used
+- name: 'Type: Discussion :speech_balloon:'
+  color: "5319E7"
+  description: Issues related to questions, discussions, or comments
+- name: 'Type: Documentation :memo:'
+  color: "0052CC"
+  description: Issues related to documentation
+- name: 'Type: Enhancement :bulb:'
+  color: "006B75"
+  description: Issues related to enhancements, improvements, new features, or new analyses
+- name: 'Type: Epic :sparkles:'
+  color: "FBCA04"
+  description: Issues related to epics, which are large bodies of work that can be broken down into small tasks
+- name: 'Type: Refactor :fire:'
+  color: "D93F0B"
+  description: Issues related to refactoring, restructuring, or cleaning up
+- name: 'Type: Valorisation :tada:'
+  color: "0E8A16"
+  description: Issues related to valorisation, dissemination, or communication
+- name: 'Type: Build :package:'
+  color: "1D76DB"
+  description: Issues related to the build system or build tooling
+- name: 'Type: Performance :zap:'
+  color: "C2E0C6"
+  description: Issues related to performance improvements
+- name: 'Type: Tests :test_tube:'
+  color: "BFDADC"
+  description: Issues related to adding or correcting tests
+- name: 'Type: Style :art:'
+  color: "D4C5F9"
+  description: Issues related to formatting that does not change behaviour
+- name: 'Type: Chore :broom:'
+  color: "FEF2C0"
+  description: Issues related to maintenance that fits no other type
+- name: 'Type: Revert :rewind:'
+  color: "E99695"
+  description: Issues related to reverting an earlier change
