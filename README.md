@@ -40,5 +40,4 @@ yq -o=json '.' .github/labels.yml |
 
 ## Licence
 
-MIT.
-See `LICENSE`.
+[MIT](https://github.com/mcanouil/template-quarto-extension?tab=MIT-1-ov-file#readme).
